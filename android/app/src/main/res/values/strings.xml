@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FishVerse</string>
+    <string name="title_activity_main">FishVerse</string>
+    <string name="package_name">com.ikan.FishVerse</string>
+    <string name="custom_url_scheme">com.ikan.FishVerse</string>
+</resources>

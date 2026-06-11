@@ -1,0 +1,3 @@
+com.ikan.FishVerse.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

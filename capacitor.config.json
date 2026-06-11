@@ -1,0 +1,9 @@
+{
+  "appId": "com.ikan.FishVerse",
+  "appName": "FishVerse",
+  "webDir": "web/dist",
+  "server": {
+    "url": "http://10.210.37.61:5173",
+    "cleartext": true
+  }
+}
